@@ -1,0 +1,8 @@
+-- Create a new instance of the Slap tool
+local slapTool = Instance.new("SlapTool")
+
+-- Set the parent of the tool to the player's character
+slapTool.Parent = game.Players.LocalPlayer.Character
+
+-- Add the tool to the player's inventory
+game.Players.LocalPlayer.Character:FindFirstChild("Humanoid"):AddTool(slapTool)
